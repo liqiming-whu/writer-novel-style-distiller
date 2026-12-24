@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate standard skill repository layout
+        run: python3 -B scripts/validate_standard_skill_layout.py
+      - name: Run regression tests
+        run: python3 -B -m unittest discover -s tests -v
+      - name: Validate built-in profiles and run end-to-end self check
+        run: python3 -B skills/writer-novel-style-distiller/scripts/self_check.py

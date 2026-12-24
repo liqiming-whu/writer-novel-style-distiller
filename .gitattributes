@@ -1,0 +1,10 @@
+# Exclude source books and local work products from source archives.
+*.txt export-ignore
+*.epub export-ignore
+*.docx export-ignore
+*.html export-ignore
+*.htm export-ignore
+*.xhtml export-ignore
+*.pdf export-ignore
+*.jsonl export-ignore
+*.zip export-ignore

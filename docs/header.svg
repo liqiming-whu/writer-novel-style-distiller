@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1280 264" width="1280" height="264" role="img" aria-labelledby="title description">
+  <title id="title">小说文风蒸馏器 · Writer Novel Style Distiller</title>
+  <desc id="description">米白纸上，一轮朱日照着层层青山。山脚的曲线展开成书页。</desc>
+  <defs>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x2="1178" y2="84">
+      <stop stop-color="#f9f5e9"/>
+      <stop offset="1" stop-color="#f1ecdc"/>
+    </linearGradient>
+    <linearGradient id="distance" x2="0" y2="1">
+      <stop stop-color="#95b0a6"/>
+      <stop offset="1" stop-color="#e4e6d9"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0.2" y2="1">
+      <stop stop-color="#47776f"/>
+      <stop offset="1" stop-color="#164540"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1280" height="264" rx="18"/></clipPath>
+    <path id="bird" d="M0 0Q11-4 19 4Q24-6 38-7Q25-3 20 9Q11 1 0 0Z"/>
+    <path id="left-page" d="M603 209C739 130 810 136 940 216"/>
+    <path id="right-page" d="M940 216C1063 141 1158 140 1300 191"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1280" height="264" fill="url(#paper)"/>
+    <circle cx="1047" cy="94" r="62" fill="#cb5437"/>
+    <path fill="url(#distance)" d="M603 209Q651 180 690 162L726 147L745 134L763 133L807 108L825 108L861 85L885 84L911 67L962 94L984 96L1001 106L1023 108L1059 129L1089 114L1121 105L1156 79L1175 78L1215 52L1246 67L1280 78V236H603Z"/>
+    <path fill="#669087" d="M603 209L709 169L781 152L839 128L866 131L905 118L935 121L977 140L996 141L1040 132L1086 110L1110 107L1147 91L1166 93L1215 79L1280 106V222H603Z"/>
+    <path fill="#dce1d4" d="M710 144Q802 130 902 148T1104 134Q1024 178 881 164Z"/>
+    <path fill="url(#ridge)" d="M603 209Q654 181 691 166L728 148L747 145L795 121L813 123L829 120L866 135L896 143L947 173L967 168L1029 144L1061 142L1093 131L1105 133L1179 104L1191 105L1229 92L1290 119V242H603Z"/>
+    <path fill="#123d3b" d="M603 209Q660 173 757 154Q837 149 939 200Q1013 154 1088 157Q1191 114 1284 134V249H603Z"/>
+    <path fill="url(#paper)" d="M603 209C739 130 810 136 940 216C1063 141 1158 140 1300 191V278H603Z"/>
+    <g fill="none" stroke="#31574e" stroke-linecap="round">
+      <g stroke-width="2.3"><use xlink:href="#left-page"/><use xlink:href="#right-page"/></g>
+      <g transform="translate(0 8)" opacity=".8"><use xlink:href="#left-page"/><use xlink:href="#right-page"/></g>
+      <g transform="translate(0 15)" opacity=".6"><use xlink:href="#left-page"/><use xlink:href="#right-page"/></g>
+      <g transform="translate(0 21)" stroke-width="4"><use xlink:href="#left-page"/><use xlink:href="#right-page"/></g>
+    </g>
+    <g fill="#254844">
+      <use xlink:href="#bird" transform="translate(745 74) rotate(-6) scale(.91)"/>
+      <use xlink:href="#bird" transform="translate(796 51) rotate(10) scale(.64)"/>
+      <use xlink:href="#bird" transform="translate(701 95) rotate(-17) scale(.47)"/>
+    </g>
+  </g>
+  <g fill="#163e3b">
+    <text x="69" y="138" font-family="Noto Serif SC, Source Han Serif SC, Songti SC, SimSun, serif"
+          font-size="68" font-weight="600" letter-spacing="5">小说文风蒸馏器</text>
+    <path stroke="#bb4c33" stroke-width="4" d="M75 179h41"/>
+    <text x="133" y="186" font-family="Georgia, Times New Roman, serif"
+          font-size="23" letter-spacing="2.2">Writer Novel Style Distiller</text>
+  </g>
+</svg>

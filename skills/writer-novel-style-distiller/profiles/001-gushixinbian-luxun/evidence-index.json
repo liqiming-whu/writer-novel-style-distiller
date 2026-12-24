@@ -1,0 +1,2177 @@
+{
+  "schema_version": "1.3",
+  "source_sha256": "263190b2467e2ae0602e0e7f82e21e1c48fb686617d5e4cc0d18994bb0fd0aed",
+  "fiction_evidence": [
+    {
+      "id": "A01",
+      "title": "补天",
+      "source_id": "S01",
+      "observation": "造人、模仿与疲乏",
+      "population": "primary_body",
+      "unit_id": "primary_body-59",
+      "source_line_range": [
+        3561,
+        3578
+      ],
+      "source_line_ranges": [
+        [
+          3561,
+          3568
+        ],
+        [
+          3571,
+          3578
+        ]
+      ],
+      "kept_source_lines": [
+        3561,
+        3562,
+        3563,
+        3564,
+        3565,
+        3566,
+        3567,
+        3568,
+        3571,
+        3572,
+        3573,
+        3574,
+        3575,
+        3576,
+        3577,
+        3578
+      ],
+      "raw_range_sha256": "834a8e6f32e1bc5cfaa2e4504952525e48616a4385f2e80bc5c361bc2ef3bf59",
+      "clean_evidence_sha256": "fbcbc25f0e40602c3d5b59a81f2ca4cf89fb0c95ac5b2f241593570fdfb31661"
+    },
+    {
+      "id": "A02",
+      "title": "补天",
+      "source_id": "S01",
+      "observation": "听话与听不懂",
+      "population": "primary_body",
+      "unit_id": "primary_body-59",
+      "source_line_range": [
+        3584,
+        3608
+      ],
+      "source_line_ranges": [
+        [
+          3584,
+          3589
+        ],
+        [
+          3591,
+          3608
+        ]
+      ],
+      "kept_source_lines": [
+        3584,
+        3585,
+        3586,
+        3587,
+        3588,
+        3589,
+        3591,
+        3592,
+        3593,
+        3594,
+        3595,
+        3596,
+        3597,
+        3598,
+        3599,
+        3600,
+        3601,
+        3602,
+        3603,
+        3604,
+        3605,
+        3606,
+        3607,
+        3608
+      ],
+      "raw_range_sha256": "129f256edac345688fba7ccc67cb98e1638d20a5cd381ae6d5160428be257b15",
+      "clean_evidence_sha256": "65feb83e855ea8a527b98cccbc764b5e53b74c810248a47eb500d76938dcb066"
+    },
+    {
+      "id": "A03",
+      "title": "补天",
+      "source_id": "S01",
+      "observation": "两回无聊、最后的工作",
+      "population": "primary_body",
+      "unit_id": "primary_body-59",
+      "source_line_range": [
+        3565,
+        3627
+      ],
+      "source_line_ranges": [
+        [
+          3565,
+          3565
+        ],
+        [
+          3609,
+          3612
+        ],
+        [
+          3617,
+          3627
+        ]
+      ],
+      "kept_source_lines": [
+        3565,
+        3609,
+        3610,
+        3611,
+        3612,
+        3617,
+        3618,
+        3619,
+        3620,
+        3621,
+        3622,
+        3623,
+        3624,
+        3625,
+        3626,
+        3627
+      ],
+      "raw_range_sha256": "6ff5c9e5e8f9c9392a6cab5e3e4435e8f0e48d5eed503df6cc56d36f1a03320e",
+      "clean_evidence_sha256": "8eb486a048c830edf4ae3b21f8b919b94d3587ef11a45ce6ea48ad37144354f9"
+    },
+    {
+      "id": "A04",
+      "title": "补天",
+      "source_id": "S01",
+      "observation": "死后的两路消息",
+      "population": "primary_body",
+      "unit_id": "primary_body-59",
+      "source_line_range": [
+        3589,
+        3632
+      ],
+      "source_line_ranges": [
+        [
+          3589,
+          3589
+        ],
+        [
+          3629,
+          3632
+        ]
+      ],
+      "kept_source_lines": [
+        3589,
+        3629,
+        3630,
+        3631,
+        3632
+      ],
+      "raw_range_sha256": "b28cdc3be9a41940387597d83b04c1080fc971996efea2604a077e9885b034d3",
+      "clean_evidence_sha256": "51c09c0dcbecc2904909b3b1ed1bacb19e845a37ff01aa818c483f1d58d8bc2b"
+    },
+    {
+      "id": "B01",
+      "title": "奔月",
+      "source_id": "S01",
+      "observation": "猎物与晚饭",
+      "population": "primary_body",
+      "unit_id": "primary_body-60",
+      "source_line_range": [
+        3641,
+        3669
+      ],
+      "source_line_ranges": [
+        [
+          3641,
+          3658
+        ],
+        [
+          3660,
+          3669
+        ]
+      ],
+      "kept_source_lines": [
+        3641,
+        3642,
+        3643,
+        3644,
+        3645,
+        3646,
+        3647,
+        3648,
+        3649,
+        3650,
+        3651,
+        3652,
+        3653,
+        3654,
+        3655,
+        3656,
+        3657,
+        3658,
+        3660,
+        3661,
+        3662,
+        3663,
+        3664,
+        3665,
+        3666,
+        3667,
+        3668,
+        3669
+      ],
+      "raw_range_sha256": "564a8202c6fd3ab16166ad03cf6cef07508c5287fb399c4d8a7215fb5ede49a8",
+      "clean_evidence_sha256": "72bf97cb3e855f6f8bb8d710f1dd5d5d42dea5331daad8ffbd39a9607853a12a"
+    },
+    {
+      "id": "B02",
+      "title": "奔月",
+      "source_id": "S01",
+      "observation": "临走交代与赔鸡",
+      "population": "primary_body",
+      "unit_id": "primary_body-60",
+      "source_line_range": [
+        3672,
+        3694
+      ],
+      "source_line_ranges": [
+        [
+          3672,
+          3675
+        ],
+        [
+          3680,
+          3694
+        ]
+      ],
+      "kept_source_lines": [
+        3672,
+        3673,
+        3674,
+        3675,
+        3680,
+        3681,
+        3682,
+        3683,
+        3684,
+        3685,
+        3686,
+        3687,
+        3688,
+        3689,
+        3690,
+        3691,
+        3692,
+        3693,
+        3694
+      ],
+      "raw_range_sha256": "fd7ff01b0ce8b37f4af442768b249e94cd653aaa1233918bd3a76cecd746fb64",
+      "clean_evidence_sha256": "19d6f15f6aa9388cf98c1c162cc52503c39f9fdcca471ba0b6592b924e6b0042"
+    },
+    {
+      "id": "B03",
+      "title": "奔月",
+      "source_id": "S01",
+      "observation": "路上的强敌，两次到家",
+      "population": "primary_body",
+      "unit_id": "primary_body-60",
+      "source_line_range": [
+        3695,
+        3717
+      ],
+      "source_line_ranges": [
+        [
+          3695,
+          3702
+        ],
+        [
+          3706,
+          3717
+        ]
+      ],
+      "kept_source_lines": [
+        3695,
+        3696,
+        3697,
+        3698,
+        3699,
+        3700,
+        3701,
+        3702,
+        3706,
+        3707,
+        3708,
+        3709,
+        3710,
+        3711,
+        3712,
+        3713,
+        3714,
+        3715,
+        3716,
+        3717
+      ],
+      "raw_range_sha256": "1be7927a7d1f79ff90eb47a5f64569d0ae09b9163eec5222d27d275f80552733",
+      "clean_evidence_sha256": "65f6224cd192bbb5e008b3d84d6349e4fa5281d8b89f2a1da393526bfd66a6b8"
+    },
+    {
+      "id": "B04",
+      "title": "奔月",
+      "source_id": "S01",
+      "observation": "从追问到射月",
+      "population": "primary_body",
+      "unit_id": "primary_body-60",
+      "source_line_range": [
+        3720,
+        3750
+      ],
+      "source_line_ranges": [
+        [
+          3720,
+          3735
+        ],
+        [
+          3736,
+          3750
+        ]
+      ],
+      "kept_source_lines": [
+        3720,
+        3721,
+        3722,
+        3723,
+        3724,
+        3725,
+        3726,
+        3727,
+        3728,
+        3729,
+        3730,
+        3731,
+        3732,
+        3733,
+        3734,
+        3735,
+        3736,
+        3737,
+        3738,
+        3739,
+        3740,
+        3741,
+        3742,
+        3743,
+        3744,
+        3745,
+        3746,
+        3747,
+        3748,
+        3749,
+        3750
+      ],
+      "raw_range_sha256": "c052dbe6c4e039b29535c8f957589e35598f483d8bf3d964e723f53535febe6a",
+      "clean_evidence_sha256": "c216210e54a5fa6adf362228ff50ce08d909bb73b81cbf3606f6d8366174300a"
+    },
+    {
+      "id": "C01",
+      "title": "理水",
+      "source_id": "S01",
+      "observation": "观水、吃饭与学说",
+      "population": "primary_body",
+      "unit_id": "primary_body-61",
+      "source_line_range": [
+        3758,
+        3788
+      ],
+      "source_line_ranges": [
+        [
+          3758,
+          3766
+        ],
+        [
+          3775,
+          3788
+        ]
+      ],
+      "kept_source_lines": [
+        3758,
+        3759,
+        3760,
+        3761,
+        3762,
+        3763,
+        3764,
+        3765,
+        3766,
+        3775,
+        3776,
+        3777,
+        3778,
+        3779,
+        3780,
+        3781,
+        3782,
+        3783,
+        3784,
+        3785,
+        3786,
+        3787,
+        3788
+      ],
+      "raw_range_sha256": "23cca8dffe0aca0f2b69869617a600f44a76ad991a61c2d9e692f930d88d15b1",
+      "clean_evidence_sha256": "f34e310bb34d49347604563411bc9233ecd845639f380c5dee2c53c270adeaff"
+    },
+    {
+      "id": "C02",
+      "title": "理水",
+      "source_id": "S01",
+      "observation": "头上的疙瘩",
+      "population": "primary_body",
+      "unit_id": "primary_body-61",
+      "source_line_range": [
+        3793,
+        3815
+      ],
+      "source_line_ranges": [
+        [
+          3793,
+          3796
+        ],
+        [
+          3805,
+          3815
+        ]
+      ],
+      "kept_source_lines": [
+        3793,
+        3794,
+        3795,
+        3796,
+        3805,
+        3806,
+        3807,
+        3808,
+        3809,
+        3810,
+        3811,
+        3812,
+        3813,
+        3814,
+        3815
+      ],
+      "raw_range_sha256": "48abb1c49ec0a5122704de1690cff20487bfb747cc5ddab3e3dd99f5ba68418c",
+      "clean_evidence_sha256": "a6ccee03675573243c27161cc482c29909e68f55ae16ee825346f62a65ad43eb"
+    },
+    {
+      "id": "C03",
+      "title": "理水",
+      "source_id": "S01",
+      "observation": "话和样品进京",
+      "population": "primary_body",
+      "unit_id": "primary_body-61",
+      "source_line_range": [
+        3816,
+        3846
+      ],
+      "source_line_ranges": [
+        [
+          3816,
+          3827
+        ],
+        [
+          3829,
+          3830
+        ],
+        [
+          3844,
+          3846
+        ]
+      ],
+      "kept_source_lines": [
+        3816,
+        3817,
+        3818,
+        3819,
+        3820,
+        3821,
+        3822,
+        3823,
+        3824,
+        3825,
+        3826,
+        3827,
+        3829,
+        3830,
+        3844,
+        3845,
+        3846
+      ],
+      "raw_range_sha256": "5331fb343458ec704959549461d9ee4f3d44541c06b435366196e38da00102cf",
+      "clean_evidence_sha256": "09dc7f4c440fc2bf4f3971634d8f1d183c573ab8b05a3e96f06b44c3bb8e19dd"
+    },
+    {
+      "id": "C04",
+      "title": "理水",
+      "source_id": "S01",
+      "observation": "办事、传说与法令",
+      "population": "primary_body",
+      "unit_id": "primary_body-61",
+      "source_line_range": [
+        3833,
+        3880
+      ],
+      "source_line_ranges": [
+        [
+          3833,
+          3843
+        ],
+        [
+          3850,
+          3860
+        ],
+        [
+          3862,
+          3868
+        ],
+        [
+          3871,
+          3880
+        ]
+      ],
+      "kept_source_lines": [
+        3833,
+        3834,
+        3835,
+        3836,
+        3837,
+        3838,
+        3839,
+        3840,
+        3841,
+        3842,
+        3843,
+        3850,
+        3851,
+        3852,
+        3853,
+        3854,
+        3855,
+        3856,
+        3857,
+        3858,
+        3859,
+        3860,
+        3862,
+        3863,
+        3864,
+        3865,
+        3866,
+        3867,
+        3868,
+        3871,
+        3872,
+        3873,
+        3874,
+        3875,
+        3876,
+        3877,
+        3878,
+        3879,
+        3880
+      ],
+      "raw_range_sha256": "3873b32eee25ff36b13c5673edb19c41fa46c85cdb3de04ff66296c7c1589139",
+      "clean_evidence_sha256": "ed75e530beccccf1c423aa7ff2ed018e98adff1c5fe302983e826b7602d401d6"
+    },
+    {
+      "id": "D01",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "养老堂、军队与门板",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3886,
+        3921
+      ],
+      "source_line_ranges": [
+        [
+          3886,
+          3906
+        ],
+        [
+          3910,
+          3921
+        ]
+      ],
+      "kept_source_lines": [
+        3886,
+        3887,
+        3888,
+        3889,
+        3890,
+        3891,
+        3892,
+        3893,
+        3894,
+        3895,
+        3896,
+        3897,
+        3898,
+        3899,
+        3900,
+        3901,
+        3903,
+        3904,
+        3905,
+        3906,
+        3910,
+        3911,
+        3912,
+        3913,
+        3914,
+        3915,
+        3916,
+        3917,
+        3918,
+        3920,
+        3921
+      ],
+      "raw_range_sha256": "ef80d93c9c807723b51aeb57728ac2a5c28cc64340dfe30d7c68915767451982",
+      "clean_evidence_sha256": "08c14f5635f1b37eca4eb14a36f2d0a83d2b1b8af76680a721959e81f8810f72"
+    },
+    {
+      "id": "D02",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "姜汤和两个人的夜话",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3923,
+        3955
+      ],
+      "source_line_ranges": [
+        [
+          3923,
+          3927
+        ],
+        [
+          3932,
+          3933
+        ],
+        [
+          3945,
+          3955
+        ]
+      ],
+      "kept_source_lines": [
+        3923,
+        3924,
+        3925,
+        3926,
+        3927,
+        3932,
+        3933,
+        3945,
+        3946,
+        3947,
+        3948,
+        3949,
+        3950,
+        3951,
+        3952,
+        3954,
+        3955
+      ],
+      "raw_range_sha256": "00c2febaa29f5161cf3717b62b769ef661cb5fc80e6c52f5cbc0e517bf3b4bdb",
+      "clean_evidence_sha256": "dd4d7a16adf53abd4d2a620696665592694e635764ec69db6333a02120ca4a35"
+    },
+    {
+      "id": "D03",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "敬老与两次尝食",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3963,
+        3996
+      ],
+      "source_line_ranges": [
+        [
+          3963,
+          3975
+        ],
+        [
+          3978,
+          3989
+        ],
+        [
+          3990,
+          3996
+        ]
+      ],
+      "kept_source_lines": [
+        3963,
+        3964,
+        3965,
+        3966,
+        3967,
+        3968,
+        3969,
+        3970,
+        3971,
+        3972,
+        3973,
+        3974,
+        3975,
+        3978,
+        3979,
+        3980,
+        3981,
+        3982,
+        3983,
+        3984,
+        3985,
+        3986,
+        3987,
+        3988,
+        3989,
+        3990,
+        3991,
+        3992,
+        3993,
+        3994,
+        3995,
+        3996
+      ],
+      "raw_range_sha256": "c742d38a00fe6c0a2f5598b8b6774b926130e8a8327c952e7e1b0b2f6c6b08fd",
+      "clean_evidence_sha256": "dd36f61414523e997a11f483f219edfa36890d674c2862996ca0f7cf9293c30e"
+    },
+    {
+      "id": "D04",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "闲谈传出去，话又转回来",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3997,
+        4016
+      ],
+      "source_line_ranges": [
+        [
+          3997,
+          4005
+        ],
+        [
+          4007,
+          4016
+        ]
+      ],
+      "kept_source_lines": [
+        3997,
+        3998,
+        3999,
+        4000,
+        4001,
+        4002,
+        4003,
+        4004,
+        4005,
+        4007,
+        4008,
+        4009,
+        4010,
+        4011,
+        4012,
+        4013,
+        4014,
+        4015,
+        4016
+      ],
+      "raw_range_sha256": "4852727ca8f7f5209acc343a9f1affcf57ca00b2898512a2fd9ccf542bfd96c6",
+      "clean_evidence_sha256": "d3d145bc053390a1878726b36d2431da862f5f1ba212cd067dac03b8cc3edc1a"
+    },
+    {
+      "id": "D05",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "两部白胡子与鹿",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3901,
+        4030
+      ],
+      "source_line_ranges": [
+        [
+          3901,
+          3901
+        ],
+        [
+          3982,
+          3986
+        ],
+        [
+          4018,
+          4028
+        ],
+        [
+          4029,
+          4030
+        ]
+      ],
+      "kept_source_lines": [
+        3901,
+        3982,
+        3983,
+        3984,
+        3985,
+        3986,
+        4018,
+        4019,
+        4020,
+        4021,
+        4022,
+        4023,
+        4024,
+        4025,
+        4026,
+        4027,
+        4028,
+        4029,
+        4030
+      ],
+      "raw_range_sha256": "d188e036c77144b96b38229658d6ed28691fe59866d29b889bcabaa4e23f3b3d",
+      "clean_evidence_sha256": "d5298f2778bdcf287d3292c7fff78b6c891ebcb9f98baf744652e944ef66e306"
+    },
+    {
+      "id": "E01",
+      "title": "铸剑",
+      "source_id": "S01",
+      "observation": "水瓮与母亲的追问",
+      "population": "primary_body",
+      "unit_id": "primary_body-63",
+      "source_line_range": [
+        4036,
+        4064
+      ],
+      "source_line_ranges": [
+        [
+          4036,
+          4047
+        ],
+        [
+          4055,
+          4064
+        ]
+      ],
+      "kept_source_lines": [
+        4036,
+        4037,
+        4038,
+        4039,
+        4040,
+        4041,
+        4042,
+        4043,
+        4044,
+        4045,
+        4046,
+        4047,
+        4055,
+        4056,
+        4057,
+        4058,
+        4059,
+        4060,
+        4061,
+        4062,
+        4063,
+        4064
+      ],
+      "raw_range_sha256": "6478237ef2b0c5201844b23ec3ef7ce3d02367620ee8d54c5aa145f940d7ab7b",
+      "clean_evidence_sha256": "5a56962fe7a278dce50b60cdbf762235446c01ba41e22c06ee0ff0e62de9c9c9"
+    },
+    {
+      "id": "E02",
+      "title": "铸剑",
+      "source_id": "S01",
+      "observation": "青剑与迟疑",
+      "population": "primary_body",
+      "unit_id": "primary_body-63",
+      "source_line_range": [
+        4066,
+        4086
+      ],
+      "source_line_ranges": [
+        [
+          4066,
+          4075
+        ],
+        [
+          4077,
+          4086
+        ]
+      ],
+      "kept_source_lines": [
+        4066,
+        4067,
+        4068,
+        4069,
+        4070,
+        4071,
+        4072,
+        4073,
+        4074,
+        4075,
+        4077,
+        4078,
+        4079,
+        4080,
+        4081,
+        4082,
+        4083,
+        4084,
+        4085,
+        4086
+      ],
+      "raw_range_sha256": "0d63bb406f2b552771a9ed1b529d165f6a4ce61e2c23580cdd5ce888f394611e",
+      "clean_evidence_sha256": "ca34dee512e8fa59b0eebc03be901071c949c70ee334a10e0ca708108369bf5b"
+    },
+    {
+      "id": "E03",
+      "title": "铸剑",
+      "source_id": "S01",
+      "observation": "托付与出发",
+      "population": "primary_body",
+      "unit_id": "primary_body-63",
+      "source_line_range": [
+        4087,
+        4113
+      ],
+      "source_line_ranges": [
+        [
+          4087,
+          4096
+        ],
+        [
+          4097,
+          4113
+        ]
+      ],
+      "kept_source_lines": [
+        4087,
+        4088,
+        4089,
+        4090,
+        4091,
+        4092,
+        4093,
+        4094,
+        4095,
+        4096,
+        4097,
+        4098,
+        4099,
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4105,
+        4106,
+        4107,
+        4108,
+        4109,
+        4110,
+        4111,
+        4112,
+        4113
+      ],
+      "raw_range_sha256": "4b3a2bafdb601b37bb6886818103c44d24b2798389bd34c7314ed8fbd333aa7d",
+      "clean_evidence_sha256": "531037e7e961256a68dc57470feeb28a38baf679ac3006ea940bb118bd49270a"
+    },
+    {
+      "id": "E04",
+      "title": "铸剑",
+      "source_id": "S01",
+      "observation": "围观如何改变位置",
+      "population": "primary_body",
+      "unit_id": "primary_body-63",
+      "source_line_range": [
+        4122,
+        4169
+      ],
+      "source_line_ranges": [
+        [
+          4122,
+          4133
+        ],
+        [
+          4136,
+          4140
+        ],
+        [
+          4148,
+          4149
+        ],
+        [
+          4161,
+          4169
+        ]
+      ],
+      "kept_source_lines": [
+        4122,
+        4123,
+        4124,
+        4125,
+        4126,
+        4127,
+        4128,
+        4129,
+        4130,
+        4131,
+        4132,
+        4133,
+        4136,
+        4137,
+        4138,
+        4139,
+        4140,
+        4148,
+        4149,
+        4161,
+        4162,
+        4163,
+        4164,
+        4165,
+        4166,
+        4167,
+        4168,
+        4169
+      ],
+      "raw_range_sha256": "f363b81c202cfa0e312a9baeec6fd93e3b25691869e8d41937fbdcf2d3913002",
+      "clean_evidence_sha256": "7b0903f5317291d8303f816e3f8e30de171c356345494cdc7cc9482150297757"
+    },
+    {
+      "id": "E05",
+      "title": "铸剑",
+      "source_id": "S01",
+      "observation": "辨认与送葬",
+      "population": "primary_body",
+      "unit_id": "primary_body-63",
+      "source_line_range": [
+        4084,
+        4193
+      ],
+      "source_line_ranges": [
+        [
+          4084,
+          4084
+        ],
+        [
+          4171,
+          4179
+        ],
+        [
+          4183,
+          4193
+        ]
+      ],
+      "kept_source_lines": [
+        4084,
+        4171,
+        4172,
+        4173,
+        4174,
+        4175,
+        4176,
+        4177,
+        4178,
+        4179,
+        4183,
+        4184,
+        4185,
+        4186,
+        4187,
+        4188,
+        4189,
+        4190,
+        4191,
+        4192,
+        4193
+      ],
+      "raw_range_sha256": "f1dc6f5799ee8f7765154c0a5c4fc46277bdb1b1b5b66c00e0260c74072c484b",
+      "clean_evidence_sha256": "ba065f0fb8efede4c80b1b62c2f5ac59aa48e58ed5e92110135330b3c40d60b9"
+    },
+    {
+      "id": "F01",
+      "title": "出关",
+      "source_id": "S01",
+      "observation": "两次来访",
+      "population": "primary_body",
+      "unit_id": "primary_body-64",
+      "source_line_range": [
+        4200,
+        4229
+      ],
+      "source_line_ranges": [
+        [
+          4200,
+          4214
+        ],
+        [
+          4215,
+          4229
+        ]
+      ],
+      "kept_source_lines": [
+        4200,
+        4201,
+        4202,
+        4203,
+        4204,
+        4205,
+        4206,
+        4207,
+        4208,
+        4209,
+        4210,
+        4211,
+        4212,
+        4213,
+        4214,
+        4215,
+        4216,
+        4217,
+        4218,
+        4219,
+        4220,
+        4221,
+        4222,
+        4223,
+        4224,
+        4225,
+        4226,
+        4227,
+        4228,
+        4229
+      ],
+      "raw_range_sha256": "5091af2453a74ce6a2dc2f5b62b83e8b04169e5b014fe1c1034c09b83155601b",
+      "clean_evidence_sha256": "3703f4e926b71ab4f775b64f98c3fd373a8b1a86c0adeb8eae6e9b4c07fb041a"
+    },
+    {
+      "id": "F02",
+      "title": "出关",
+      "source_id": "S01",
+      "observation": "牙齿和出行",
+      "population": "primary_body",
+      "unit_id": "primary_body-64",
+      "source_line_range": [
+        4213,
+        4256
+      ],
+      "source_line_ranges": [
+        [
+          4213,
+          4214
+        ],
+        [
+          4237,
+          4246
+        ],
+        [
+          4252,
+          4256
+        ]
+      ],
+      "kept_source_lines": [
+        4213,
+        4214,
+        4237,
+        4238,
+        4239,
+        4240,
+        4241,
+        4242,
+        4243,
+        4244,
+        4245,
+        4246,
+        4252,
+        4253,
+        4254,
+        4255,
+        4256
+      ],
+      "raw_range_sha256": "95cbbdd27aa89ba15c5b2ac7543deaf72d9d242c70cd56676fd0b3c2ffe1d685",
+      "clean_evidence_sha256": "4fb211c887be64a2fc36bd04a0df86941d57e7bc36f9d1866217580487a44c6a"
+    },
+    {
+      "id": "F03",
+      "title": "出关",
+      "source_id": "S01",
+      "observation": "听不懂而要讲义",
+      "population": "primary_body",
+      "unit_id": "primary_body-64",
+      "source_line_range": [
+        4258,
+        4275
+      ],
+      "source_line_ranges": [
+        [
+          4258,
+          4265
+        ],
+        [
+          4267,
+          4275
+        ]
+      ],
+      "kept_source_lines": [
+        4258,
+        4259,
+        4260,
+        4261,
+        4262,
+        4263,
+        4264,
+        4265,
+        4267,
+        4268,
+        4269,
+        4270,
+        4271,
+        4272,
+        4273,
+        4274,
+        4275
+      ],
+      "raw_range_sha256": "ffcb85704a9aa02dd83afdac392543d0d264be18c7e556ff2c8845bf36e4221c",
+      "clean_evidence_sha256": "a38d26d90682a2eeaddd343aef41fd5b11651a2b2ff4c7ea4f04c02465e81ce6"
+    },
+    {
+      "id": "F04",
+      "title": "出关",
+      "source_id": "S01",
+      "observation": "书和粮食",
+      "population": "primary_body",
+      "unit_id": "primary_body-64",
+      "source_line_range": [
+        4276,
+        4298
+      ],
+      "source_line_ranges": [
+        [
+          4276,
+          4284
+        ],
+        [
+          4288,
+          4298
+        ]
+      ],
+      "kept_source_lines": [
+        4276,
+        4277,
+        4278,
+        4279,
+        4280,
+        4281,
+        4282,
+        4283,
+        4284,
+        4288,
+        4289,
+        4290,
+        4291,
+        4292,
+        4293,
+        4294,
+        4295,
+        4296,
+        4297,
+        4298
+      ],
+      "raw_range_sha256": "41662e6f33ab9f328d04727198354fb1b8ec6674e1efee2402aba6506b87a118",
+      "clean_evidence_sha256": "f7b6ebbf3c83e57113d55b4f73c34eaee3e5a070fe20f99cf4402065daac329a"
+    },
+    {
+      "id": "G01",
+      "title": "非攻",
+      "source_id": "S01",
+      "observation": "出门，脚痛与备守",
+      "population": "primary_body",
+      "unit_id": "primary_body-65",
+      "source_line_range": [
+        4304,
+        4352
+      ],
+      "source_line_ranges": [
+        [
+          4304,
+          4330
+        ],
+        [
+          4332,
+          4352
+        ]
+      ],
+      "kept_source_lines": [
+        4304,
+        4305,
+        4306,
+        4307,
+        4308,
+        4309,
+        4310,
+        4311,
+        4312,
+        4313,
+        4314,
+        4315,
+        4316,
+        4317,
+        4318,
+        4319,
+        4320,
+        4321,
+        4322,
+        4323,
+        4324,
+        4325,
+        4326,
+        4327,
+        4328,
+        4329,
+        4330,
+        4332,
+        4333,
+        4334,
+        4335,
+        4336,
+        4337,
+        4338,
+        4339,
+        4340,
+        4341,
+        4342,
+        4343,
+        4344,
+        4345,
+        4346,
+        4347,
+        4348,
+        4349,
+        4350,
+        4351,
+        4352
+      ],
+      "raw_range_sha256": "60386a7c9df9542fe692d54604372d2e7e1e153046b4dd0644f36491fde810f9",
+      "clean_evidence_sha256": "b354287da78d6f4a755beae31763ff5439d7a8445574c36f9ffa3a8131ace348"
+    },
+    {
+      "id": "G02",
+      "title": "非攻",
+      "source_id": "S01",
+      "observation": "问路和借衣",
+      "population": "primary_body",
+      "unit_id": "primary_body-65",
+      "source_line_range": [
+        4354,
+        4387
+      ],
+      "source_line_ranges": [
+        [
+          4354,
+          4367
+        ],
+        [
+          4371,
+          4387
+        ]
+      ],
+      "kept_source_lines": [
+        4354,
+        4355,
+        4356,
+        4357,
+        4358,
+        4359,
+        4360,
+        4361,
+        4362,
+        4363,
+        4364,
+        4365,
+        4366,
+        4367,
+        4371,
+        4372,
+        4373,
+        4374,
+        4375,
+        4376,
+        4377,
+        4378,
+        4379,
+        4380,
+        4381,
+        4382,
+        4383,
+        4384,
+        4386,
+        4387
+      ],
+      "raw_range_sha256": "8e17480545054c11375df476790fc54c0101cd028cceddb72ee399a5fa93a87a",
+      "clean_evidence_sha256": "f57d12d139aa2849c26fac97fccd3a370b89ad32c253b79cfe5ad7781e7be120"
+    },
+    {
+      "id": "G03",
+      "title": "非攻",
+      "source_id": "S01",
+      "observation": "点头以后",
+      "population": "primary_body",
+      "unit_id": "primary_body-65",
+      "source_line_range": [
+        4375,
+        4402
+      ],
+      "source_line_ranges": [
+        [
+          4375,
+          4380
+        ],
+        [
+          4388,
+          4402
+        ]
+      ],
+      "kept_source_lines": [
+        4375,
+        4376,
+        4377,
+        4378,
+        4379,
+        4380,
+        4388,
+        4389,
+        4390,
+        4391,
+        4392,
+        4393,
+        4394,
+        4395,
+        4396,
+        4397,
+        4398,
+        4399,
+        4400,
+        4401,
+        4402
+      ],
+      "raw_range_sha256": "c4e8f9cb7158704ddb8a9cf18386a0bce27598587d64dd3c8af1682bda4dca74",
+      "clean_evidence_sha256": "3b2d45a2cfce00a3228280eb9e40da6188c4b24360f360bd5e025d6eb8e515d8"
+    },
+    {
+      "id": "G04",
+      "title": "非攻",
+      "source_id": "S01",
+      "observation": "还衣、同乡饭与归路",
+      "population": "primary_body",
+      "unit_id": "primary_body-65",
+      "source_line_range": [
+        4404,
+        4424
+      ],
+      "source_line_ranges": [
+        [
+          4404,
+          4412
+        ],
+        [
+          4415,
+          4424
+        ]
+      ],
+      "kept_source_lines": [
+        4404,
+        4405,
+        4406,
+        4407,
+        4408,
+        4409,
+        4410,
+        4411,
+        4412,
+        4415,
+        4416,
+        4417,
+        4418,
+        4419,
+        4420,
+        4421,
+        4422,
+        4423,
+        4424
+      ],
+      "raw_range_sha256": "db06da5e4d1560673fb05bbcd8218007e824ab04b16d3ed047a77bf1f8568050",
+      "clean_evidence_sha256": "a62f5a06617cfaaa39b3f18e961c8f88a1cb24f639137e89d5a20b6cf6466ec6"
+    },
+    {
+      "id": "H01",
+      "title": "起死",
+      "source_id": "S01",
+      "observation": "要一个会回答的髑髅",
+      "population": "primary_body",
+      "unit_id": "primary_body-66",
+      "source_line_range": [
+        4430,
+        4459
+      ],
+      "source_line_ranges": [
+        [
+          4430,
+          4447
+        ],
+        [
+          4449,
+          4459
+        ]
+      ],
+      "kept_source_lines": [
+        4430,
+        4431,
+        4432,
+        4433,
+        4434,
+        4435,
+        4436,
+        4437,
+        4438,
+        4439,
+        4440,
+        4441,
+        4442,
+        4443,
+        4444,
+        4445,
+        4446,
+        4447,
+        4449,
+        4450,
+        4451,
+        4452,
+        4453,
+        4454,
+        4455,
+        4456,
+        4457,
+        4458,
+        4459
+      ],
+      "raw_range_sha256": "c57aef3fe87787653fb0ea17f51cbe1eb50c3741d17b8f40c0db666559994cc8",
+      "clean_evidence_sha256": "091f8a5c8fbde39ab9c8dbd0d48bc285db6d7f18c2bcc91163a3d4aaf53479db"
+    },
+    {
+      "id": "H02",
+      "title": "起死",
+      "source_id": "S01",
+      "observation": "昨天与五百多年",
+      "population": "primary_body",
+      "unit_id": "primary_body-66",
+      "source_line_range": [
+        4460,
+        4487
+      ],
+      "source_line_ranges": [
+        [
+          4460,
+          4477
+        ],
+        [
+          4480,
+          4487
+        ]
+      ],
+      "kept_source_lines": [
+        4460,
+        4461,
+        4462,
+        4463,
+        4464,
+        4465,
+        4466,
+        4467,
+        4468,
+        4469,
+        4470,
+        4471,
+        4472,
+        4473,
+        4474,
+        4475,
+        4476,
+        4477,
+        4480,
+        4481,
+        4482,
+        4483,
+        4484,
+        4485,
+        4486,
+        4487
+      ],
+      "raw_range_sha256": "167b3697ae2d47abaaab827b158fbf48f94b790cd3776457ef6cdcd3cc78d9cf",
+      "clean_evidence_sha256": "c01ea3d1ce7e0b6893107a2c69af8ce56c4266ad0d28fffbd2a4b41e12f4fd09"
+    },
+    {
+      "id": "H03",
+      "title": "起死",
+      "source_id": "S01",
+      "observation": "不灵的召唤与灵验的警笛",
+      "population": "primary_body",
+      "unit_id": "primary_body-66",
+      "source_line_range": [
+        4490,
+        4528
+      ],
+      "source_line_ranges": [
+        [
+          4490,
+          4508
+        ],
+        [
+          4513,
+          4528
+        ]
+      ],
+      "kept_source_lines": [
+        4490,
+        4491,
+        4492,
+        4493,
+        4494,
+        4495,
+        4496,
+        4497,
+        4498,
+        4499,
+        4500,
+        4501,
+        4502,
+        4503,
+        4504,
+        4505,
+        4506,
+        4507,
+        4508,
+        4513,
+        4514,
+        4515,
+        4516,
+        4517,
+        4518,
+        4519,
+        4520,
+        4521,
+        4522,
+        4523,
+        4524,
+        4525,
+        4526,
+        4527,
+        4528
+      ],
+      "raw_range_sha256": "f85224a060dc7d67fb216d7c03b0828134b84786cef93bb8ba7244e51b59d3fb",
+      "clean_evidence_sha256": "42f882416f254a37a05d4e65708b7583ca095e2c9a3804c84a8c8a8b3fe6118d"
+    },
+    {
+      "id": "H04",
+      "title": "起死",
+      "source_id": "S01",
+      "observation": "交人和交事",
+      "population": "primary_body",
+      "unit_id": "primary_body-66",
+      "source_line_range": [
+        4529,
+        4558
+      ],
+      "source_line_ranges": [
+        [
+          4529,
+          4538
+        ],
+        [
+          4539,
+          4558
+        ]
+      ],
+      "kept_source_lines": [
+        4529,
+        4530,
+        4531,
+        4532,
+        4533,
+        4534,
+        4535,
+        4536,
+        4537,
+        4538,
+        4539,
+        4540,
+        4541,
+        4542,
+        4543,
+        4544,
+        4545,
+        4546,
+        4547,
+        4548,
+        4549,
+        4550,
+        4551,
+        4552,
+        4553,
+        4554,
+        4555,
+        4556,
+        4557,
+        4558
+      ],
+      "raw_range_sha256": "861c101678f1342a74c57674287f54e1a9217de368878ec11774df0defeb1188",
+      "clean_evidence_sha256": "4cda95bf4d2458da59f53774a492e8203310ebbff29889ddd98e633acc428bb4"
+    },
+    {
+      "id": "B05",
+      "title": "奔月",
+      "source_id": "S01",
+      "observation": "同一壁七样兵器原序重列，两次看壁时的视线、夜饭和问话",
+      "population": "primary_body",
+      "unit_id": "primary_body-60",
+      "source_line_range": [
+        3657,
+        3727
+      ],
+      "source_line_ranges": [
+        [
+          3657,
+          3658
+        ],
+        [
+          3720,
+          3727
+        ]
+      ],
+      "kept_source_lines": [
+        3657,
+        3658,
+        3720,
+        3721,
+        3722,
+        3723,
+        3724,
+        3725,
+        3726,
+        3727
+      ],
+      "raw_range_sha256": "8a0b0895b8f373a08fd6a5fa6408adb3580c4954ac34278ffc40c7a6ea82cb14",
+      "clean_evidence_sha256": "e29c22ca5236bd109637864b9394c2f24d0e632e6bf92c4df4f679ba8fd625e5"
+    },
+    {
+      "id": "C05",
+      "title": "理水",
+      "source_id": "S01",
+      "observation": "两人先后各打两个呵欠，钓黄鳝分别入行程与代表的话",
+      "population": "primary_body",
+      "unit_id": "primary_body-61",
+      "source_line_range": [
+        3805,
+        3823
+      ],
+      "source_line_ranges": [
+        [
+          3805,
+          3808
+        ],
+        [
+          3820,
+          3823
+        ]
+      ],
+      "kept_source_lines": [
+        3805,
+        3806,
+        3807,
+        3808,
+        3820,
+        3821,
+        3822,
+        3823
+      ],
+      "raw_range_sha256": "6243b19a25054b2d22286333d20c629c8f135e880e16d1d96039994a5612df74",
+      "clean_evidence_sha256": "1937c923ccca03b84cf32b864268d28b9cc3f34c6a52451bc09ed19c0bf0d640"
+    },
+    {
+      "id": "A05",
+      "title": "补天",
+      "source_id": "S01",
+      "observation": "双方的天讨用语与女娲的再次询问",
+      "population": "primary_body",
+      "unit_id": "primary_body-59",
+      "source_line_range": [
+        3591,
+        3600
+      ],
+      "source_line_ranges": [
+        [
+          3591,
+          3600
+        ]
+      ],
+      "kept_source_lines": [
+        3591,
+        3592,
+        3593,
+        3594,
+        3595,
+        3596,
+        3597,
+        3598,
+        3599,
+        3600
+      ],
+      "raw_range_sha256": "3db52d575833197ea922715581096daac4c27f2b80c6bee806938601c958b483",
+      "clean_evidence_sha256": "d3a5f6e97a8493a2e709dc33cec7685f3dbce903a66896d94dd158b6cac9e1fe"
+    },
+    {
+      "id": "D06",
+      "title": "采薇",
+      "source_id": "S01",
+      "observation": "用烙饼所需工夫计算等待的长短",
+      "population": "primary_body",
+      "unit_id": "primary_body-62",
+      "source_line_range": [
+        3904,
+        3921
+      ],
+      "source_line_ranges": [
+        [
+          3904,
+          3904
+        ],
+        [
+          3910,
+          3910
+        ],
+        [
+          3921,
+          3921
+        ]
+      ],
+      "kept_source_lines": [
+        3904,
+        3910,
+        3921
+      ],
+      "raw_range_sha256": "54da7a3b3c4b02da7cdcba9ca1a37af060ac02a81fbebac03292beaacd84ef04",
+      "clean_evidence_sha256": "50ffff024fe54169757bccee67bb1f7fc72ded195ffd05c0d2a21b3d9f02c839"
+    },
+    {
+      "id": "F05",
+      "title": "出关",
+      "source_id": "S01",
+      "observation": "两次拜访、吸与呼、临别请茶，以及第一回取腊鹅的声音",
+      "population": "primary_body",
+      "unit_id": "primary_body-64",
+      "source_line_range": [
+        4207,
+        4227
+      ],
+      "source_line_ranges": [
+        [
+          4207,
+          4214
+        ],
+        [
+          4221,
+          4227
+        ]
+      ],
+      "kept_source_lines": [
+        4207,
+        4208,
+        4209,
+        4210,
+        4211,
+        4212,
+        4213,
+        4214,
+        4221,
+        4222,
+        4223,
+        4224,
+        4225,
+        4226,
+        4227
+      ],
+      "raw_range_sha256": "630eb374d89265b83411197bf65ca41da74696d29a8f32c4674e14e8511f6f8c",
+      "clean_evidence_sha256": "bad8a57a21c85c9b4881efc4d49cb76744e205959d1c779ba143582728a86ad9"
+    }
+  ],
+  "companion_evidence": [
+    {
+      "id": "P01",
+      "source_id": "S01",
+      "title": "故事新编·序言",
+      "population": "author_context",
+      "source_line_range": [
+        3546,
+        3554
+      ],
+      "kept_source_lines": [
+        3547,
+        3548,
+        3549,
+        3550,
+        3551,
+        3552
+      ],
+      "raw_range_sha256": "7c12ae18c4024e5577bd842e0c69f728b1889b13cfdd999deac290461bedbae3",
+      "clean_evidence_sha256": "1078e650ffc94a8c72a9117c99a2c78056159fbe5e00ae1d87f44bcf7d277206",
+      "observation": "八则计划与编成、十三年跨度、认真与油滑的作者自评；不作为小说正史。"
+    }
+  ],
+  "feature_evidence": [
+    {
+      "heading": "先有一桩不便",
+      "evidence_ids": [
+        "F02",
+        "G01",
+        "H01"
+      ]
+    },
+    {
+      "heading": "本领大，难处也从本领里来",
+      "evidence_ids": [
+        "B01",
+        "B03"
+      ]
+    },
+    {
+      "heading": "大事有年月，小事也费工夫",
+      "evidence_ids": [
+        "D01",
+        "D02",
+        "G04"
+      ]
+    },
+    {
+      "heading": "好好地写一回壮丽",
+      "evidence_ids": [
+        "A03",
+        "E01"
+      ]
+    },
+    {
+      "heading": "心里反复，手也跟着反复",
+      "evidence_ids": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "heading": "上一回吃过的苦，下一回手上就有分寸",
+      "evidence_ids": [
+        "D03",
+        "D04"
+      ]
+    },
+    {
+      "heading": "赶路的人也得停下来问路",
+      "evidence_ids": [
+        "G01",
+        "G02"
+      ]
+    },
+    {
+      "heading": "到了险处，认真到底",
+      "evidence_ids": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "heading": "换双眼睛，重认一回",
+      "evidence_ids": [
+        "A01",
+        "A02"
+      ]
+    },
+    {
+      "heading": "这份好看，得站在哪里才有",
+      "evidence_ids": [
+        "C01",
+        "C03"
+      ]
+    },
+    {
+      "heading": "替人把理由想周全",
+      "evidence_ids": [
+        "D02",
+        "D03",
+        "G04"
+      ]
+    },
+    {
+      "heading": "旁白很肯说人家的好话",
+      "evidence_ids": [
+        "A04",
+        "C01",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "heading": "说的是一个字，想的是两件事",
+      "evidence_ids": [
+        "H01",
+        "H02",
+        "G03"
+      ]
+    },
+    {
+      "heading": "古话到了谁嘴里，便替谁办事",
+      "evidence_ids": [
+        "A05",
+        "C04"
+      ]
+    },
+    {
+      "heading": "道理讲完了，老乡还要留饭",
+      "evidence_ids": [
+        "G02",
+        "G03",
+        "G04"
+      ]
+    },
+    {
+      "heading": "话在嘴里重复，戏在手上换了人",
+      "evidence_ids": [
+        "H02",
+        "H03",
+        "H04"
+      ]
+    },
+    {
+      "heading": "礼数周全，手上愈来愈不客气",
+      "evidence_ids": [
+        "F05",
+        "D03",
+        "F02"
+      ]
+    },
+    {
+      "heading": "越办越周到",
+      "evidence_ids": [
+        "C03",
+        "E05",
+        "F03",
+        "H02"
+      ]
+    },
+    {
+      "heading": "轮到自己，另有一层道理",
+      "evidence_ids": [
+        "B04",
+        "D04",
+        "H02",
+        "H03",
+        "H04"
+      ]
+    },
+    {
+      "heading": "看热闹，看到自己身上",
+      "evidence_ids": [
+        "C02",
+        "D04",
+        "E02",
+        "E05"
+      ]
+    },
+    {
+      "heading": "笑声过后，再多留一会儿",
+      "evidence_ids": [
+        "D04",
+        "D05"
+      ]
+    },
+    {
+      "heading": "想得长，做得快",
+      "evidence_ids": [
+        "E02",
+        "G01",
+        "G04"
+      ]
+    },
+    {
+      "heading": "拿手里的活计量光阴",
+      "evidence_ids": [
+        "D06",
+        "E05"
+      ]
+    },
+    {
+      "heading": "话说完了，屋里还有声息",
+      "evidence_ids": [
+        "F05",
+        "F01"
+      ]
+    },
+    {
+      "heading": "各打了两个大呵欠",
+      "evidence_ids": [
+        "C05",
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "heading": "墙上的七件兵器",
+      "evidence_ids": [
+        "B05",
+        "B01",
+        "B04"
+      ]
+    },
+    {
+      "heading": "事情办完了，换一副手来收拾",
+      "evidence_ids": [
+        "C04",
+        "E04",
+        "E05",
+        "F04"
+      ]
+    },
+    {
+      "heading": "有时，只消陪她收好工具",
+      "evidence_ids": [
+        "A03",
+        "F04",
+        "G04"
+      ]
+    },
+    {
+      "heading": "木片出土以后",
+      "evidence_ids": [
+        "D05",
+        "A04",
+        "C04"
+      ]
+    }
+  ],
+  "hash_method": "原始行号从 1 开始。raw_range_sha256 对应 source_line_range 首尾之间的原始行，含中间未选段。正文实际取证范围见 source_line_ranges。clean_evidence_sha256 仅取 kept_source_lines，去首尾空白及注号。均以 LF 连接，末尾无换行，UTF-8。"
+}
